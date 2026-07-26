@@ -47,6 +47,24 @@
   file = {C:\Users\ronde\Zotero\storage\J8ZTN2R2\11423374.html}
 }
 
+@misc{bakerMonitoringReasoningModels2025a,
+  title = {Monitoring {{Reasoning Models}} for {{Misbehavior}} and the {{Risks}} of {{Promoting Obfuscation}}},
+  author = {Baker, Bowen and Huizinga, Joost and Gao, Leo and Dou, Zehao and Guan, Melody Y. and Madry, Aleksander and Zaremba, Wojciech and Pachocki, Jakub and Farhi, David},
+  year = 2025,
+  month = mar,
+  number = {arXiv:2503.11926},
+  eprint = {2503.11926},
+  primaryclass = {cs.AI},
+  publisher = {arXiv},
+  doi = {10.48550/arXiv.2503.11926},
+  urldate = {2026-07-24},
+  abstract = {Mitigating reward hacking---where AI systems misbehave due to flaws or misspecifications in their learning objectives---remains a key challenge in constructing capable and aligned models. We show that we can monitor a frontier reasoning model, such as OpenAI o3-mini, for reward hacking in agentic coding environments by using another LLM that observes the model's chain-of-thought (CoT) reasoning. CoT monitoring can be far more effective than monitoring agent actions and outputs alone, and we further found that a LLM weaker than o3-mini, namely GPT-4o, can effectively monitor a stronger model. Because CoT monitors can be effective at detecting exploits, it is natural to ask whether those exploits can be suppressed by incorporating a CoT monitor directly into the agent's training objective. While we show that integrating CoT monitors into the reinforcement learning reward can indeed produce more capable and more aligned agents in the low optimization regime, we find that with too much optimization, agents learn obfuscated reward hacking, hiding their intent within the CoT while still exhibiting a significant rate of reward hacking. Because it is difficult to tell when CoTs have become obfuscated, it may be necessary to pay a monitorability tax by not applying strong optimization pressures directly to the chain-of-thought, ensuring that CoTs remain monitorable and useful for detecting misaligned behavior.},
+  archiveprefix = {arXiv},
+  langid = {english},
+  keywords = {Computer Science - Artificial Intelligence},
+  file = {C:\Users\ronde\Zotero\storage\PV3BBXM7\Baker et al. - 2025 - Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.pdf}
+}
+
 @misc{betserAgenTRIMToolRisk2026,
   title = {{{AgenTRIM}}: {{Tool Risk Mitigation}} for {{Agentic AI}}},
   shorttitle = {{{AgenTRIM}}},
@@ -213,6 +231,25 @@
   langid = {american}
 }
 
+@misc{erricoAutonomousActionRuntime2026a,
+  title = {Autonomous {{Action Runtime Management}}({{AARM}}):{{A System Specification}} for {{Securing AI-Driven Actions}} at {{Runtime}}},
+  shorttitle = {Autonomous {{Action Runtime Management}}({{AARM}})},
+  author = {Errico, Herman},
+  year = 2026,
+  month = feb,
+  number = {arXiv:2602.09433},
+  eprint = {2602.09433},
+  primaryclass = {cs.CR},
+  publisher = {arXiv},
+  doi = {10.48550/arXiv.2602.09433},
+  urldate = {2026-07-26},
+  abstract = {As artificial intelligence systems evolve from passive assistants into autonomous agents capable of executing consequential actions, the security boundary shifts from model outputs to tool execution. Traditional security paradigms---log aggregation, perimeter defense, and post-hoc forensics---cannot protect systems where AI-driven actions are irreversible, execute at machine speed, and originate from potentially compromised orchestration layers. This paper introduces Autonomous Action Runtime Management (AARM), an open specification for securing AI-driven actions at runtime. AARM defines a runtime security system that intercepts actions before execution, accumulates session context, evaluates against policy and intent alignment, enforces authorization decisions, and records tamper-evident receipts for forensic reconstruction. We formalize a threat model addressing prompt injection, confused deputy attacks, data exfiltration, and intent drift. We introduce an action classification framework distinguishing forbidden, context-dependent deny, and context-dependent allow actions. We propose four implementation architectures---protocol gateway, SDK instrumentation, kernel eBPF, and vendor integration---with distinct trust properties, and specify minimum conformance requirements for AARM-compliant systems. AARM is model-agnostic, frameworkagnostic, and vendor-neutral, treating action execution as the stable security boundary. This specification aims to establish industry-wide requirements before proprietary fragmentation forecloses interoperability.},
+  archiveprefix = {arXiv},
+  langid = {english},
+  keywords = {Computer Science - Artificial Intelligence,Computer Science - Cryptography and Security},
+  file = {C:\Users\ronde\Zotero\storage\BKZU3QEM\Errico - 2026 - Autonomous Action Runtime Management(AARM)A System Specification for Securing AI-Driven Actions at.pdf}
+}
+
 @inproceedings{gosmarPromptInjectionDetection2025,
   title = {Prompt {{Injection Detection}} and {{Mitigation}} with {{AI Multiagent NLP-based Agentic Frameworks}}},
   booktitle = {2025 3rd {{International Conference}} on {{Foundation}} and {{Large Language Models}} ({{FLLM}})},
@@ -224,6 +261,17 @@
   urldate = {2026-06-08},
   abstract = {Prompt injection is a significant challenge for generative AI systems because it can lead to unintended outputs. We introduce a Multiagent NLP-based experimental framework, specifically designed to address prompt injection vulnerabilities through layered detection and metadata mechanisms. The framework orchestrates specialized AI agents to generate responses, detect vulnerabilities, and mitigate injection effects. An empirical evaluation of 500 engineered injection prompts was conducted, with ten different prompt injection categories properly generated and shuffled (50 prompts for each injection attack category). The experimental results show a significant reduction in the injection score and an increased detection of prompt injection markers, indicating potential applications for mitigation. Novel metrics---including Injection Success Rate (ISR), Policy Override Frequency (POF), Prompt Sanitization Rate (PSR), and Compliance Consistency Score (CCS)---are proposed to derive a composite Total Injection Vulnerability Score (TIVS). The system utilizes the vendor-independent OFP (Open Floor Protocol) framework for agentic AI communication via structured JSON messages. It encapsulates APIs using natural language while also comparing and extending a previously established multiagent experiment on hallucination mitigation to address the specific challenges of prompt injection.},
   keywords = {Agentic AI,AI interoperability,AI Security,LLM security,Metadata,multiagent systems,Natural languages,Observability,Optical fibers,Pipelines,Prevention and mitigation,Prompt engineering,Prompt Engineering,Prompt injection,Protocols,Security}
+}
+
+@misc{gtm-kiranHome,
+  title = {Home},
+  author = {{gtm-Kiran}},
+  journal = {OWASP Gen AI Security Project},
+  urldate = {2026-07-26},
+  abstract = {Identifying and tackling the risks of Gen AI systems and applications OWASP GenAI Security Project A global community-driven and expert led initiative to create freely available open source guidance and resources for understanding and mitigating security and safety concerns for Generative AI~ applications and adoption. Members k+ Countries + AI Cybersecurity Publications + What's New [\dots ]},
+  howpublished = {https://genai.owasp.org/},
+  langid = {american},
+  file = {C:\Users\ronde\Zotero\storage\9MAVSNHC\genai.owasp.org.html}
 }
 
 @inproceedings{jiangAgenticAICybersecurity2026,
@@ -464,6 +512,12 @@
   file = {C\:\\Users\\ronde\\Zotero\\storage\\J5VFB3BN\\Mitchell - 2026 - When the Agent Is the Adversary Architectural Requirements for Agentic AI Containment After the Apr.pdf;C\:\\Users\\ronde\\Zotero\\storage\\R7XHL5S2\\2604.html}
 }
 
+@misc{MITREATLAS,
+  title = {{{MITRE ATLAS}}™},
+  urldate = {2026-07-26},
+  howpublished = {https://atlas.mitre.org/}
+}
+
 @article{morallesSystematicLiteratureReview2026,
   title = {A {{Systematic Literature Review}} of {{Agentic AI}}: {{Definitions}}, {{Architectures}}, and {{Challenges}}},
   shorttitle = {A {{Systematic Literature Review}} of {{Agentic AI}}},
@@ -478,6 +532,14 @@
   abstract = {This Systematic Literature Review (SLR) synthesizes the rapidly evolving state of Agentic AI, analyzing peer-reviewed studies published between 2021 and 2025. We organize the current body of knowledge into a taxonomy comprising five distinct research fields: Memory Cognition, Networking Systems, Trust Safety, Evaluation Limits, and Applications Use-Cases. Our intersection analysis reveals a research landscape currently in an ``exploitation'' phase, heavily skewed toward Applications Use-Cases (31.9\%) and the practical implementation of Autonomy. While the community is successfully operationalizing existing autonomous capabilities, we identify a critical ``research desert'' regarding Adaptability and New Models. The findings indicate a scarcity of architectural frameworks designed to support long-term resilience and dynamic behavior modification in unforeseen environments. To advance Agentic AI from brittle prototypes to robust real-world systems, we conclude that future research must pivot from solely demonstrating autonomy toward engineering adaptability and developing novel modeling paradigms that prioritize responsiveness to change.},
   keywords = {Agentic AI,artificial intelligence,Artificial intelligence,Databases,Deserts,Ethics,Filtering,Planning,Surveys,systematic literature review,Systematic literature review,taxonomy,Taxonomy},
   file = {C:\Users\ronde\Zotero\storage\7MNRWB3B\Moralles et al. - 2026 - A Systematic Literature Review of Agentic AI Definitions, Architectures, and Challenges.pdf}
+}
+
+@misc{OpenPolicyAgent,
+  title = {Open {{Policy Agent}} - {{Homepage}} \textbar{} {{Open Policy Agent}}},
+  urldate = {2026-07-26},
+  howpublished = {https://openpolicyagent.org/},
+  langid = {english},
+  file = {C:\Users\ronde\Zotero\storage\WCJUCQR2\openpolicyagent.org.html}
 }
 
 @misc{PackageHallucinationImpacts,
@@ -556,6 +618,16 @@
   urldate = {2026-06-08},
   howpublished = {https://www.opensecurityarchitecture.org/patterns/sp-047/},
   file = {C:\Users\ronde\Zotero\storage\74WTMHTW\sp-047.html}
+}
+
+@misc{SecureagenticsAdrian2026,
+  title = {Secureagentics/{{Adrian}}},
+  year = 2026,
+  month = jul,
+  urldate = {2026-07-24},
+  abstract = {Open-source runtime AI agent security tool - monitors and controls AI agents, catching malicious tool use, prompt injection, and policy drift in real time, before the agent acts.},
+  copyright = {Apache-2.0},
+  howpublished = {Secure Agentics}
 }
 
 @inproceedings{sharmaWillfulDisobedienceAutomatically2026,
