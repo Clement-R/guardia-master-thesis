@@ -480,15 +480,15 @@
       {\bf\the\thesisfrontpagetypename}
     \end{center}
     \vspace{\fill}\normalsize
-    % \the\thesisauthor\hfill\if\thesisweb0 \the\thesisfrontpagestudentnumber{} \the\thesisauthorstudentnumber\fi\\%
+    \the\thesisauthor\hfill % \if\thesisweb0 \the\thesisfrontpagestudentnumber{} \the\thesisauthorstudentnumber\fi\\%
     \if\thesisweb0 \the\thesisfrontpageborn\fi\\[3em]
-    \newcounter{supervisors}\makeatletter%
-    \@for \name:=\the\thesissupervisors\do{%
-      \addtocounter{supervisors}{1}\arabic{supervisors}. %
-      \the\thesisfrontpagesupervisor: \name \\%
-    }%
+    % \newcounter{supervisors}\makeatletter%
+    % \@for \name:=\the\thesissupervisors\do{%
+    %   \addtocounter{supervisors}{1}\arabic{supervisors}. %
+    %   \the\thesisfrontpagesupervisor: \name \\%
+    % }%
     \makeatother\\[3em]%
-    \the\thesisfrontpagedateofsubmission: \the\thesissubmissiondate
+    % \the\thesisfrontpagedateofsubmission: \the\thesissubmissiondate
   \end{titlepage}
 }%
 
