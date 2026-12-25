@@ -265,7 +265,7 @@
   \ifthenelse{\equal{\thesisuniversity}{gcs}}{%
     \global\thesisfrontpageuniversity{Guardia Cybersecurity School}
     \global\thesisfrontpagefaculty{Majeure Blue Team}
-    \global\thesisfrontpagecourse{Gestionnaire de la sécurité des données, des réseaux et des systèmes}
+    \global\thesisfrontpagecourse{Gestionnaire de la sécurité des données, des réseaux et des systèmes\\Titre certifié de niveau 7 enregistré au RNCP sous le n°~37796}
   }{}
 }{}
 \ifthenelse{\equal{\documentlanguage}{english}}{%
@@ -426,14 +426,14 @@
 \newtoks\thesisdeclarationtext
 \newtoks\thesisfrontmatterkeywords
 \ifthenelse{\equal{\documentlanguage}{french}}{%
-  \global\thesisfrontpagetypename{Thèse de master}
+  \global\thesisfrontpagetypename{Mémoire de fin d'études}
   \global\thesisfrontpagestudentnumber{Numéro étudiant}
   \global\thesisfrontpageborn{Né le \the\thesisauthordateofbirth{}}
   \global\thesisfrontpagesupervisor{Directeur de mémoire}
   \global\thesisfrontpagedateofsubmission{Date de rendu}
   \global\thesisdeclarationtitle{Déclaration}
   \global\thesisdeclarationtext{Sauf indication contraire dans le texte ou %
-    dans les références, cette thèse est entièrement le fruit de mes propres travaux de recherche.}
+    dans les références, ce mémoire est entièrement le fruit de mes propres travaux de recherche.}
   \global\thesisfrontmatterkeywords{Keywords}
 }{}
 \ifthenelse{\equal{\documentlanguage}{english}}{%
@@ -466,8 +466,7 @@
 \newcommand{\frontpage}{%
   \begin{titlepage}
     \vspace{2cm}
-    \hspace*{-1cm}
-    \parbox{10cm}{\normalsize
+    \noindent\parbox{\textwidth}{\normalsize
       \the\thesisfrontpageuniversity\\
       \the\thesisfrontpagefaculty\\
       \the\thesisfrontpagecourse\the\thesisprogramme}
@@ -480,8 +479,8 @@
       {\bf\the\thesisfrontpagetypename}
     \end{center}
     \vspace{\fill}\normalsize
-    \the\thesisauthor\hfill % \if\thesisweb0 \the\thesisfrontpagestudentnumber{} \the\thesisauthorstudentnumber\fi\\%
-    \if\thesisweb0 \the\thesisfrontpageborn\fi\\[3em]
+    \the\thesisauthor\hfill Année universitaire 2026-2027 % \if\thesisweb0 \the\thesisfrontpagestudentnumber{} \the\thesisauthorstudentnumber\fi\\%
+    \\[3em]
     % \newcounter{supervisors}\makeatletter%
     % \@for \name:=\the\thesissupervisors\do{%
     %   \addtocounter{supervisors}{1}\arabic{supervisors}. %

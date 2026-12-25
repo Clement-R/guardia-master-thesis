@@ -16,8 +16,8 @@
   %
   % Values
   % ------
-  \ThesisSetTitle{Sécuriser l'autonomie : Cadre de défense des IA agentiques par le monitoring comportemental}
-  \ThesisSetKeywords{These, are, my, Keywords} % only for PDF meta attributes
+  \ThesisSetTitle{Sécuriser l'autonomie : limiter l'escalade humaine dans le contrôle des IA agentiques par classification calibrée}
+  \ThesisSetKeywords{IA agentique, Cybersécurité, Human-in-the-Loop, Escalade humaine, Classification sélective, Fatigue d'approbation, Injection de prompt, AARM} % only for PDF meta attributes
   \ThesisSetLocation{Lyon, France} 
 
   \ThesisSetAuthor{Clément RONDEAU}
@@ -28,7 +28,7 @@
   % Supervisors should usually be Professors from the candidate's university. A second supervisor is not always needed. 
   \ThesisSetSupervisors{Dr.}
 
-  \ThesisSetSubmissionDate{30}{7}{2026}
+  \ThesisSetSubmissionDate{30}{6}{2027}
 
   %
   % Utils
@@ -56,11 +56,11 @@
 \begin{document}
 \begin{frontmatter}
   \begin{abstract}
-    L'évolution rapide des modèles de langage vers des agents IA autonomes transforme le paysage informatique des entreprises. Désormais capables d'exécuter des workflows complexes en plusieurs étapes, d'interagir avec des bases de données et d'effectuer des appels d'API, ces systèmes étendent considérablement la surface d'attaque au moment de l'exécution (runtime). Des vecteurs tels que l'injection de prompt indirecte permettent désormais à des attaquants d'altérer le comportement des agents pour exécuter des actions non autorisées ou exfiltrer des informations confidentielles.
+    L'évolution rapide des modèles de langage vers des agents IA autonomes transforme le paysage informatique des entreprises. Désormais capables d'exécuter des workflows complexes en plusieurs étapes, d'interagir avec des bases de données et d'effectuer des appels d'API, ces systèmes déplacent la surface d'attaque vers l'exécution (runtime). Des vecteurs tels que l'injection de prompt indirecte permettent à des attaquants d'altérer le comportement des agents pour exécuter des actions non autorisées ou exfiltrer des informations confidentielles. Pour y répondre, le cadre AARM (Autonomous Action Runtime Management) spécifie un plan de contrôle qui intercepte chaque action avant son exécution, puis l'autorise, la refuse, la modifie, la suspend ou la soumet à une validation humaine. L'outil open source Adrian, aligné sur ce cadre, en implémente les principes en analysant les actions et le raisonnement de l'agent. Ces architectures renvoient toutefois à un opérateur humain les actions dont la conformité est incertaine (Human-in-the-Loop). Face à des agents opérant à haute fréquence, ces sollicitations répétées entraînent une fatigue d'approbation : l'opérateur finit par valider machinalement, ce qui dégrade la vigilance que l'escalade devait garantir et freine le passage à l'échelle.
 
-    Face à la multiplication de ces incidents et aux limites des défenses statiques, ce mémoire étudie la sécurisation des architectures agentiques par le suivi de leur exécution. L'objectif central est de concevoir et d'évaluer des mécanismes de validation automatique des actions et des appels d'outils, afin d'assurer un contrôle en temps réel tout en limitant l'impact et le goulot d'étranglement de l'intervention humaine systématique (Human-in-the-Loop). La démarche est appuyée par une preuve de concept (PoC) illustrant l'efficacité de ce cadre de contrôle face aux menaces d'injection et de dérive comportementale.
+    Ce mémoire vise à réduire ces escalades sans dégrader la sécurité. Nous proposons d'intégrer à Adrian une couche de décision fondée sur un classifieur calibré qui estime, pour chaque action incertaine, la probabilité qu'elle soit malveillante. Deux seuils de décision délimitent trois issues : les actions à faible risque sont autorisées, celles à risque élevé sont bloquées, et seules les actions résiduellement incertaines sont escaladées vers l'humain. Conçue pour respecter le cadre AARM, cette couche n'intervient que sur les actions qu'Adrian aurait soumises à validation, et chacune de ses décisions est tracée pour l'audit. Elle est évaluée sur des benchmarks publics de sécurité des agents, face à l'escalade systématique et au refus par défaut, en réservant au test des familles d'attaques absentes de l'entraînement. Le critère principal est le taux d'escalades évitées à rappel constant, complété par le taux de faux positifs et la latence ajoutée.
     \\ \\
-    \keywords{IA Agentique, Cybersécurité, Validation Automatique, Monitoring Runtime, Human-in-the-Loop, Injection de Prompt, Exfiltration de Données}
+    \keywords{IA agentique, Cybersécurité, Human-in-the-Loop, Escalade humaine, Classification sélective, Fatigue d'approbation, Injection de prompt, AARM}
 
   \end{abstract}
 
@@ -74,8 +74,8 @@
 \end{frontmatter}
 
 % \include{todolist}
-\include{chapitre1}
-\include{chapitre2}
+\include{chapitres/chapitre1}
+\include{chapitres/chapitre2}
 
 % \include{appendixA}
 \include{ai_declaration}
